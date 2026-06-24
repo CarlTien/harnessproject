@@ -1,4 +1,3 @@
-```
-# AI Harness specific directories
-.ai-harness/
-```
+# Examples and documentation
+*.md
+*.html
